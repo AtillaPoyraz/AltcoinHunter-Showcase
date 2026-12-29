@@ -18,6 +18,17 @@ An independent software engineering research project exploring market-data proce
 
 Data processing, automated workflows, reproducible testing, system observability and reliability.
 
+## Hybrid infrastructure
+
+AltcoinHunter uses a two-device research environment that combines a **Raspberry Pi 4** with an **Ubuntu Linux workstation**. The systems are used together for software development, automated workflows, controlled testing and reliability research across different hardware environments.
+
+| Platform | Role in the research environment |
+| --- | --- |
+| Raspberry Pi 4 | Compact, low-power computing environment |
+| Ubuntu workstation | Development, analysis and controlled testing environment |
+
+![Raspberry Pi 4](https://img.shields.io/badge/Raspberry%20Pi%204-A22846?style=flat-square&logo=raspberrypi&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+
 ## Research approach
 
 Evaluate software behavior with controlled tests before considering any operational use.
