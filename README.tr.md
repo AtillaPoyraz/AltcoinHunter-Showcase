@@ -18,6 +18,17 @@ Piyasa verisi işleme ve algoritmik sistem araştırmasına odaklanan bağımsı
 
 Veri işleme, otomasyon, tekrarlanabilir test, sistem gözlemlenebilirliği ve güvenilirlik.
 
+## Hibrit altyapı
+
+AltcoinHunter, **Raspberry Pi 4** ile **Ubuntu Linux iş istasyonunu** birlikte kullanan iki cihazlı bir araştırma ortamına sahiptir. Bu sistemler farklı donanım ortamlarında yazılım geliştirme, otomasyon, kontrollü testler ve sistem güvenilirliği araştırmaları için birlikte kullanılır.
+
+| Platform | Araştırma ortamındaki rolü |
+| --- | --- |
+| Raspberry Pi 4 | Kompakt, düşük güç tüketimli bilgi işlem ortamı |
+| Ubuntu iş istasyonu | Geliştirme, analiz ve kontrollü test ortamı |
+
+![Raspberry Pi 4](https://img.shields.io/badge/Raspberry%20Pi%204-A22846?style=flat-square&logo=raspberrypi&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+
 ## Araştırma yaklaşımı
 
 Operasyonel kullanımdan önce kontrollü testlerle yazılım davranışını değerlendirme.
