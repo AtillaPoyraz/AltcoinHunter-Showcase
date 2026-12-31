@@ -12,7 +12,7 @@
 
 ## Proje hakkında
 
-AltcoinHunter V7, piyasa verisi ve yazılım mühendisliği odaklı bağımsız bir araştırma platformudur. Temel tasarım ilkesi sürekli veri toplamayı çevrim dışı araştırma, veri uygunluk doğrulaması ve kontrollü sanal işlem (paper) deneylerinden ayırmaktır. Canlı işlem hizmeti veya yatırım ürünü değildir.
+AltcoinHunter, piyasa verisi ve yazılım mühendisliği odaklı bağımsız bir araştırma platformudur. Temel tasarım ilkesi sürekli veri toplamayı çevrim dışı araştırma, veri uygunluk doğrulaması ve kontrollü sanal işlem (paper) deneylerinden ayırmaktır. Canlı işlem hizmeti veya yatırım ürünü değildir.
 
 ## Sistem mimarisi
 
@@ -69,6 +69,23 @@ Bu kavramsal mimaride veri toplama ve paper araştırma hatları ayrıdır. Dağ
 ## Araştırma ve doğrulama
 
 Çevrim dışı replay ve sanal işlem simülasyonu, gerçek işlemlerden ayrı tutulur. Proje tekrarlanabilirlik, veri kalitesi, gerçekçi değerlendirme kısıtları ve bağımsız test edilebilir sistem davranışını araştırır. Yeterlilik çalışmaları devam etmektedir; altyapının işlevsel olması kârlılık kanıtı veya gerçek emir yetkisi anlamına gelmez.
+
+## Geliştirme odağı — funding araştırması ve depolama uygunluğu
+
+Güncel geliştirme programı bağımsız Ubuntu paper araştırma ortamını funding (fonlama) verisi deneyleri ve depolama/aktarım uygunluk çalışmalarıyla genişletiyor. Funding V3 bir araştırma adayıdır; canlı işlem ürünü değildir.
+
+| Çalışma alanı | Mühendislik odağı |
+| --- | --- |
+| Funding araştırması | Bağımsız herkese açık veri gözlemleri, tekrarlanabilir sanal deneyler, belirlenimci uygunluk kontrolleri ve kontrollü aşama geçişleri. |
+| Depolama kimliği | Test kanıtına güvenmeden önce hedef NVMe (Non-Volatile Memory Express) depolama aygıtının kimliğini ve sağlığını doğrulama; hızlı çalışma alanını uzun süreli arşiv sorumluluğundan ayırma. |
+| Aktarım hata sınırlandırması | Kesintileri, eski veya eksik girdileri ve geçersiz depolama/aktarım koşullarını tespit etme; bozulmuş durumu sessizce kabul etmek yerine kanıtı koruma. |
+| Sürüm adayı doğrulaması | Kaynak ve çıktı kimliğini sabitleme, bütünlük ve regresyon sonuçlarını denetleme; çevrim dışı doğrulamayı operasyonel uygunluktan ayırma. |
+
+### Uygunluk durumu — 31 Aralık 2026
+
+Geliştiricinin bildirdiği sonuçlar: Funding V3 kontrolleri 304/304, regresyon kontrolleri 46/46, strict adayının çevrim dışı kontrolleri 90/90, depolama kimliği kontrolleri 20/20. Ayrı SMART (Self-Monitoring, Analysis and Reporting Technology — aygıt sağlık izleme) kontrolünün de başarılı olduğu bildirildi. Bunlar mühendislik doğrulama sayılarıdır; performans veya yatırım sonucu değildir. Public vitrin için testler yeniden çalıştırılmadı ve özel ham kanıtlar incelenmedi.
+
+**Operasyonel uygunluk beklemede.** Çevrim dışı başarı dayanıklılığı, kesintisiz veri uygunluğunu veya yeni bir deney için yetkiyi kanıtlamaz. Bu belge canlı işlem yetkisi vermez.
 
 ## Durum ve sınırlılıklar
 

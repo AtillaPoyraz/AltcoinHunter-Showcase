@@ -12,7 +12,7 @@
 
 ## Overview
 
-AltcoinHunter V7 is an independent market-data and software engineering research platform. Its central design principle is to separate continuous data collection from offline research, data qualification and controlled paper experiments. It is not a live trading service or an investment product.
+AltcoinHunter is an independent market-data and software engineering research platform. Its central design principle is to separate continuous data collection from offline research, data qualification and controlled paper experiments. It is not a live trading service or an investment product.
 
 ## System architecture
 
@@ -69,6 +69,23 @@ The Raspberry Pi continues local capture when the workstation is unavailable; th
 ## Research and validation
 
 Offline replay and paper simulation are separated from live trading. The project explores reproducibility, data quality, realistic evaluation constraints and independently testable system behavior. Qualification is ongoing; infrastructure functionality is not evidence of profitability or authorization to execute real orders.
+
+## Development spotlight — funding research and storage qualification
+
+The current development program extends the separate Ubuntu paper-research environment with funding-data experiments and storage/transport qualification. Funding V3 is a research candidate, not a live trading product.
+
+| Workstream | Engineering focus |
+| --- | --- |
+| Funding research | Independent public-data observations, repeatable paper experiments, deterministic qualification checks and controlled promotion gates. |
+| Storage identity | Verify the intended NVMe (Non-Volatile Memory Express) device and its health before trusting test evidence; distinguish fast working storage from long-term archival responsibilities. |
+| Transport containment | Detect interruptions, stale or incomplete inputs and invalid storage/transport conditions; preserve evidence instead of silently accepting a degraded state. |
+| Release-candidate validation | Pin source and artifact identity, check integrity and regression results, and separate offline verification from live operational qualification. |
+
+### Qualification status — 31 December 2026
+
+Developer-reported results indicate 304/304 Funding V3 checks, 46/46 regression checks, 90/90 offline strict-candidate checks and 20/20 storage identity checks; a separate SMART (Self-Monitoring, Analysis and Reporting Technology) health check was reported as passing. These are engineering validation counts, not performance or investment results. The public showcase has not rerun the suites or inspected private raw evidence.
+
+**Operational qualification remains pending.** Offline checks do not establish endurance, continuous data eligibility or authorization to run a new experiment. Live execution is not authorized by this documentation.
 
 ## Status and limitations
 

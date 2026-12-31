@@ -1,6 +1,17 @@
-# Mühendislik günlüğü · AltcoinHunter V7
+# Mühendislik günlüğü · AltcoinHunter
 
 [Proje tanıtımı](README.tr.md) · [English](DEVLOG.md)
+
+## 31 Aralık 2026 — Funding araştırması ve depolama doğrulaması
+
+Public proje adı artık **AltcoinHunter**; V7 ve Funding V3 ayrı public ürün isimleri değil, iç geliştirme iterasyonlarıdır.
+
+- Veri toplama ve geçmiş veri incelemesinden bağımsız Funding V3 paper araştırma doğrulamasına devam edildi.
+- Strict NVMe kimlik ve aktarım uygunluğu adayı; bütünlük kontrolleri ve açık engelleme durumlarıyla geliştirildi.
+- Geliştiricinin bildirdiği kontroller: Funding V3 304/304, regresyon 46/46, çevrim dışı aday 90/90 ve depolama kimliği 20/20. SMART sağlık kontrolünün başarılı olduğu bildirildi.
+- Çevrim dışı aday doğrulaması operasyonel dayanıklılık ve çalıştırmaya hazır olmaktan ayrıdır. Operasyonel uygunluk beklemededir; yeni paper çalıştırması yetkilendirilmiş sayılmaz.
+
+**Sonraki adım:** Aşama geçişinden önce operasyonel ön koşulları ve ayrıca yetkilendirilen dayanıklılık/aktarım uygunluk testlerini tamamlamak. Özel çalışma kayıtları, eşikler, işlem mantığı veya performans sonuçları paylaşılmaz.
 
 ## 29 Aralık 2026 — Veri toplama ile araştırmanın ayrılması
 
